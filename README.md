@@ -1,60 +1,40 @@
+# Syed Zaki Ul Hassan
 
-# Hi, I'm Syed Zaki Ul Hassan 👋
+### AI & Full-Stack Developer
 
-### Full-Stack Developer | Node.js | PHP | MERN Stack
+Software Engineering graduate focused on building modern web applications, backend systems, and AI-powered solutions.
 
-I'm a Software Engineering graduate passionate about building scalable web applications, developing backend systems, and solving real-world problems through technology.
+I enjoy turning ideas into practical software through clean code, problem-solving, and continuous learning.
 
-- 💻 Focused on Full-Stack Web Development
-- ⚙️ Interested in Backend Development and REST APIs
-- 🌱 Continuously learning modern web technologies
-- 🚀 Building practical projects and AI-powered applications
-- 🤝 Open to collaboration and software development opportunities
+### Technical Skills
 
-## 🛠️ Technical Skills
+**Languages:** JavaScript, PHP, Python
 
-**Frontend**
-- HTML5, CSS3, JavaScript
-- React.js, Tailwind CSS
+**Frontend:** React.js, HTML5, CSS3, Tailwind CSS
 
-**Backend**
-- Node.js, Express.js
-- PHP
-- REST API Development
-- JWT Authentication
+**Backend:** Node.js, Express.js, REST APIs
 
-**Databases**
-- MongoDB
-- MySQL
+**Databases:** MongoDB, MySQL
 
-**Tools**
-- Git, GitHub
-- Postman
-- VS Code
+**AI & Machine Learning:** NLP, Hugging Face, AI integration
 
-## 🚀 Featured Projects
+**Tools:** Git, GitHub, Postman, VS Code
 
-### 1. ACINA – AI Contract Intelligence and Negotiation Assistant
-An AI-powered contract management application designed to analyze contracts, identify risky clauses, and assist with contract negotiations.
+### Featured Projects
 
-**Technologies:** MERN Stack, Python, NLP, MongoDB
+**ACINA — AI Contract Intelligence and Negotiation Assistant**
 
-[View Repository](https://github.com/SyedZaki03/ACINA)
+AI-powered contract analysis, risk detection, and negotiation assistance.
 
-### 2. MERN Car Rental System
-A web-based car rental application designed to manage vehicle listings and rental operations.
+[View Project](https://github.com/SyedZaki03/ACINA)
 
-**Technologies:** JavaScript, MERN Stack
+**MERN Car Rental System**
 
-[View Repository](https://github.com/SyedZaki03/Car-Rental-System)
+A full-stack car rental application with authentication, booking management, and administration features.
 
-## 📊 GitHub Statistics
+[View Project](https://github.com/SyedZaki03/Car-Rental-System)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=SyedZaki03&show_icons=true&theme=tokyonight)
+### Connect With Me
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=SyedZaki03&layout=compact&theme=tokyonight)
-
-## 🤝 Connect With Me
-
-- [LinkedIn](https://www.linkedin.com/in/syedzakiulhassan/)
-- [GitHub](https://github.com/SyedZaki03)
+- GitHub: [@SyedZaki03](https://github.com/SyedZaki03)
+- LinkedIn: [Syed Zaki Ul Hassan](https://www.linkedin.com/in/syedzakiulhassan/)
