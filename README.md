@@ -1,40 +1,56 @@
-# Syed Zaki Ul Hassan
+# Hi, I'm Syed Zaki Ul Hassan 👋
 
-### AI & Full-Stack Developer
+### AI & Full-Stack Developer | Software Engineering Graduate
 
-Software Engineering graduate focused on building modern web applications, backend systems, and AI-powered solutions.
+I build web applications, backend services, and AI-powered tools. My interests include practical AI integration, API development, full-stack engineering, and turning ideas into useful software.
 
-I enjoy turning ideas into practical software through clean code, problem-solving, and continuous learning.
+- 💻 Working with **JavaScript, React, Node.js, Express, PHP, and Python**
+- 🤖 Exploring **AI integrations, NLP, and machine-learning workflows**
+- 🧩 Interested in clean APIs, secure application design, and maintainable code
+- 🌱 Continuously learning and improving through hands-on projects
 
-### Technical Skills
+## Tech stack
 
-**Languages:** JavaScript, PHP, Python
+**Languages**  
+JavaScript · PHP · Python · SQL
 
-**Frontend:** React.js, HTML5, CSS3, Tailwind CSS
+**Frontend**  
+React · HTML5 · CSS3 · Tailwind CSS · Vite
 
-**Backend:** Node.js, Express.js, REST APIs
+**Backend**  
+Node.js · Express · REST APIs · PHP
 
-**Databases:** MongoDB, MySQL
+**Databases**  
+MongoDB · MySQL
 
-**AI & Machine Learning:** NLP, Hugging Face, AI integration
+**AI / ML**  
+NLP · Hugging Face · BERT · LLM API integration
 
-**Tools:** Git, GitHub, Postman, VS Code
+**Tools**  
+Git · GitHub · Postman · VS Code
 
-### Featured Projects
+## Featured projects
 
-**ACINA — AI Contract Intelligence and Negotiation Assistant**
+### [JARVIS — Local AI Desktop & Developer Assistant](https://github.com/SyedZaki03/JARVIS)
+A local-first Windows assistant built with Python, FastAPI, React, and Ollama. Includes developer tools, approval-gated automation, optional voice and vision capabilities, and local memory.
 
-AI-powered contract analysis, risk detection, and negotiation assistance.
+**Stack:** Python · FastAPI · React · TypeScript · Ollama
 
-[View Project](https://github.com/SyedZaki03/ACINA)
+### [ACINA — AI Contract Intelligence and Negotiation Assistant](https://github.com/SyedZaki03/ACINA)
+An AI-assisted contract workflow project combining a React interface, Express API, MongoDB, a Python BERT classification worker, and Groq-powered chat.
 
-**MERN Car Rental System**
+**Stack:** React · Node.js · Express · MongoDB · Python · BERT · Groq
 
-A full-stack car rental application with authentication, booking management, and administration features.
+### [MERN Car Rental System](https://github.com/SyedZaki03/Car-Rental-System)
+A full-stack car rental application with car listings, booking workflows, user accounts, and administration features.
 
-[View Project](https://github.com/SyedZaki03/Car-Rental-System)
+**Stack:** React · Node.js · Express · MongoDB
 
-### Connect With Me
+## Connect
 
-- GitHub: [@SyedZaki03](https://github.com/SyedZaki03)
-- LinkedIn: [Syed Zaki Ul Hassan](https://www.linkedin.com/in/syedzakiulhassan/)
+- **GitHub:** [@SyedZaki03](https://github.com/SyedZaki03)
+- **LinkedIn:** [Syed Zaki Ul Hassan](https://www.linkedin.com/in/syedzakiulhassan/)
+
+---
+
+*Thanks for visiting my profile. I'm always interested in learning, building, and collaborating on useful software projects.*
